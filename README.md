@@ -8,6 +8,7 @@
 - Web システムの受託開発（winspire）
 - 自作アプリ・サービスの開発と公開
 
+## 技術スタック
 ![技術スタック](https://skillicons.dev/icons?i=php,python,js,nodejs,html,css,laravel,django,nextjs,nuxtjs,react,vue,jquery,alpinejs,tailwind,bootstrap,vuetify,mysql,postgres,linux,aws,gcp&perline=11)
 
 ![Codex](https://img.shields.io/badge/Codex-000000?style=flat-square)
